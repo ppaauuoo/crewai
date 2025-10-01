@@ -1,0 +1,23 @@
+[project]
+name = "chat_app"
+version = "0.1.0"
+description = "chat-app using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.201.1,<1.0.0"
+]
+
+[project.scripts]
+chat_app = "chat_app.main:run"
+run_crew = "chat_app.main:run"
+train = "chat_app.main:train"
+replay = "chat_app.main:replay"
+test = "chat_app.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
